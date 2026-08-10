@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Mundo 2/AulaTeste-Python/.idea/TesteAula.iml" filepath="$PROJECT_DIR$/Mundo 2/AulaTeste-Python/.idea/TesteAula.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/mundo1.iml" filepath="$PROJECT_DIR$/.idea/mundo1.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/python-cursoemvideo.iml" filepath="$PROJECT_DIR$/.idea/python-cursoemvideo.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/pythonteste.iml" filepath="$PROJECT_DIR$/.idea/pythonteste.iml" />
