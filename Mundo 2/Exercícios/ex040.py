@@ -3,6 +3,7 @@ n1 = float(input('Digite a primeira nota: '))
 n2 = float(input('Digite a segunda nota: '))
 nota = (n1 + n2) / 2
 print('-=-'*11)
+print(f'Primeira nota: {n1}\nSegunda nota: {n2}')
 if nota >= 7:
     print('Aprovado!')
 elif 7 > nota >= 5:

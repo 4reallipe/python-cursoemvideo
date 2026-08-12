@@ -6,19 +6,27 @@ from random import choice
 jokenpo = ['pedra', 'papel', 'tesoura']
 maquina = choice(jokenpo)
 
-print('-=-'*10)
-print('--'*5 ,'Jokenpô', '--'*5)
+print('-=-'*4, ' Jokenpô ', '-=-'*4)
+
 # escolha
+
 usuario = str(input('Escolha: ')).strip().lower()
+if usuario not in jokenpo:
+    print('Opção inválida.')
+    print('-=-' * 10)
+    exit()
 print('-=-'*10)
-print('Calculando resultado...')
-sleep(2)
+print('Jo', end='')
+sleep(0.5)
+print('Ken', end='')
+sleep(0.5)
+print('Po!!!')
 print('-=-'*10)
 
 # resultado
 
 print(f'Sua escolha: [ {usuario.title()} ]')
-print(f'Escolha da máquina: [ {maquina} ]')
+print(f'Escolha da máquina: [ {maquina.title()} ]\nResultado: ', end='')
 if usuario == jokenpo[0] and maquina == jokenpo[2]:
     print('Ganhou')
 elif usuario == jokenpo[1] and maquina == jokenpo[0]:
