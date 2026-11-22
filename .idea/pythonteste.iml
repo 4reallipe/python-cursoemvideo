@@ -2,6 +2,7 @@
 <module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$/Mundo1/AulaTeste-Python">
+      <sourceFolder url="file://$MODULE_DIR$/Mundo1/AulaTeste-Python/src" />
       <excludeFolder url="file://$MODULE_DIR$/Mundo1/AulaTeste-Python/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="/usr/bin/python3" jdkType="Python SDK" />
